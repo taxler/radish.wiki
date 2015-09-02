@@ -6,7 +6,7 @@
  * The first part of the query starts with an input set that contains one item: the context item.
  * If a query part is `(self)`, then the output set is the same as the input set.
  * If a query part is `(container)`, then the output set includes the container of every item in the input set (or at least, every item that _has_ a container).
- * If a query part is `(ancestor)`, then the output set includes the ancestors of every item in the input set.
+ * If a query part is `(ancestors)`, then the output set includes the ancestors of every item in the input set.
  * If a query part is a valid item name, then:
   * ...if this is also the _first_ query part, then the output set will include items that both have this name and are sub-items of the context item _or any of its ancestors_;
     * (To override this, and be sure to only include sub-items from the context item itself and _not_ any of its ancestors, start your query with `(self).subitemname` instead of just `subitemname`.)
