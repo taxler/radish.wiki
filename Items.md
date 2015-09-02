@@ -1,7 +1,7 @@
  * The Universe is an item.
  * Each item has a name.
- * The Universe's name is: `universe`
- * An item's name may not contain whitespace, or the following characters:  
+ * The Universe's name is: "`universe`"
+ * An item's name must be at least one character long, and may not contain whitespace, or any of the following characters:  
 `. , : ; ! & | ( ) [ ] { } < > " \ / * ? | @ # + =`
  * Each item contains zero or more sub-items.
  * An item may not contain itself as a sub-item, or as a sub-item of a sub-item, and so on.
@@ -11,8 +11,18 @@
  * An item may not directly contain two different sub-items with the same name.
  * If multiple definitions describe an item with the same name and the same containing item, those definitions should be considered to be partial definitions of the same item, and therefore should be effectively merged into a single definition.
  * Each item provides a namespace.
- * The Universe's namespace is: `universe.​`
+ * The Universe's namespace is: "`universe.​`" (including the final dot)
  * A sub-item's namespace is the containing item's namespace, followed by the sub-item's name, followed by a dot: `.`
  * Each item has an absolute identifier, also known as the item's id.
- * The Universe's absolute identifier is: `universe`
+ * The Universe's absolute identifier is: "`universe`"
  * A sub-item's absolute identifier is the containing item's namespace, followed by the sub-item's name.
+ * As well as absolute identifiers, there are relative identifiers. These identify items in relation to a given context item.
+ * If a relative identifier is "`(self)`", then it refers to the context item itself.
+ * If a relative identifier is a valid item name, then:
+  * ...if it is the name of one of the context item's sub-items, it refers to that sub-item.
+  * ...otherwise - unless the context item is the Universe - re-apply this relative identifier, shifting the context "one level up", from this item to its containing item.
+  * (If the context item *is* the Universe, then this relative identifier is invalid for this context.)
+ * If a relative identifier contains at least one dot "`.`" then:
+  * ...the identifier is split into two parts - before and after the *final* dot, ignoring any previous dots
+  * ...the first part is itself used as a relative identifier, on the same context item
+  * ...the second part is used as the name of a sub-item, contained by the item referred to by the first part
