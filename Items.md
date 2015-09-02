@@ -30,7 +30,7 @@
   * ...the first part is itself applied as a relative identifier, on the same context item;
   * ...the second part is used as the name of a sub-item, contained by the item referred to by the first part.
   * This sub-item is the item referred to by the original relative identifier.
- * An item query is similar to an item identifier, but it refers to a set of items (that may be empty) instead of one specific item.
+ * An item query is similar to an item identifier, but it refers to a set of items (that may be an empty set) instead of one specific item.
  * Any valid item identifier is also a valid item query, that describes a set with that one item in it.
  * In an item query, the star symbol `*` can be used as part or all of an item name in order to match items with any series of characters in place of the star.
   * For example, `a.b*b` could match `a.bob`, `a.bib` and `a.blob`, while `a.*` would match every sub-item of item "a"
