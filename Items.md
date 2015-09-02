@@ -4,14 +4,14 @@
  * An item's name must be at least one character long, and may not contain whitespace, or any of the following characters:  
 `. , : ; ! & | ( ) [ ] { } < > " \ / * ? | @ # + =`
  * Each item contains zero or more sub-items.
- * An item may not contain itself as a sub-item, or as a sub-item of a sub-item, and so on.
+ * The ancestor items of an item - except the Universe - are its container item and its container item's ancestor items.
+ * The Universe has zero ancestor items.
+ * An item cannot be one of its own ancestors.
  * The ordering of sub-items contained by a given item is a consistent, predictable sequence.
  * The ordering of sub-items will usually be a [natural sort order](https://en.wikipedia.org/wiki/Natural_sort_order) on the items' names.
  * The ordering of sub-items may be explicitly modified on a per-case basis.
  * An item may not directly contain two different sub-items with the same name.
  * If multiple definitions describe an item with the same name and the same containing item, those definitions should be considered to be partial definitions of the same item, and therefore should be effectively merged into a single definition.
- * The ancestor items of an item - except the Universe - are its container item and its container item's ancestor items.
- * The Universe has zero ancestor items.
  * Each item provides a namespace.
  * The Universe's namespace is: "`universe.​`" (including the final dot)
  * A sub-item's namespace is the containing item's namespace, followed by the sub-item's name, followed by a dot: `.`
