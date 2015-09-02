@@ -1,10 +1,17 @@
  * An item query is similar to an item identifier, but it refers to a set of items (that may be an empty set) instead of one specific item.
- * If an item query ends with `.**` then:
-  * ...split off the rest of the query and evaluate it as its own item query to get a set of items;
-  * ...get a second set of items that have at least one ancestor in this first set;
-  * ...this second set of items is the result of the query.
- * 
- * In an item query, the star symbol `*` can be used as part or all of an item name in order to match items with any series of characters in place of the star.
-  * For example, `a.b*b` could match `a.bob`, `a.bib` and `a.blob`, while `a.*` would match every sub-item of item "a"
- * The double star `**` can be used in place of a whole item name to indicate any sequence of one or more item names separated by dots.
-  * For example, the item query `a.**.b` could include `a.b`, `a.x.b`, `a.x.y.z.b`, and any other item with the name "b" that has an ancestor with the name "a".
+ * An item query is evaluated against a context item. Unless otherwise specified, the context item will be the Universe.
+ * An item query consists of a series of parts separated by `.` dots.
+ * When an item query is evaluated, each part of the query left-to-right is used in turn to generate a set of items based on the previous set of items, and the final output set from the last part is the result set of the query.
+ * The first part of the query starts with an input set that contains one item: the context item.
+ * If a query part is `(self)`, then the output set is the same as the input set.
+ * If a query part is `(container)`, then the output set includes the container of every item in the input set.
+ * If a query part is a valid item name, the output set includes items that both have this name, and are sub-items of one of the items found in the input set.
+ * If a query part contains at least one bar `|`, then:
+  * ...the query part is split into two - before and after the first `|`;
+  * ...both sides are separately evaluated as query parts on the same input set;
+  * ...the combined union of both sides' output sets becomes the final output set.
+ * If a query part contains at least one star symbol `*`, then:
+  * ...if the part is `*`, then the output set includes all sub-items of any of the items in the input set;
+  * ...if the part is `**`, then the output set includes items that have at least one ancestor in the input set;
+  * ...otherwise, the output set includes items that are both sub-items of any of the items in the input set, and also have a name that matches this query part with each `*` replaced by any sequence of characters.
+   * For example, a query part `bad*` could include items with names `baddie`, 'badger` and `badminton`; the query part `b*l*n` could include items `babylon`, `brooklyn`, `balloon` and `bloodstain`.
