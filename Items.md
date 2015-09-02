@@ -25,4 +25,5 @@
  * If a relative identifier contains at least one dot "`.`" then:
   * ...the identifier is split into two parts - before and after the *final* dot, ignoring any previous dots;
   * ...the first part is itself applied as a relative identifier, on the same context item;
-  * ...the second part is used as the name of a sub-item, contained by the item referred to by the first part - this sub-item is the item referred to by the original relative identifier.
+  * ...the second part is used as the name of a sub-item, contained by the item referred to by the first part.
+  * This sub-item is the item referred to by the original relative identifier.
