@@ -35,4 +35,4 @@
  * In an item query, the star symbol `*` can be used as part or all of an item name in order to match items with any series of characters in place of the star.
   * For example, `a.b*b` could match `a.bob`, `a.bib` and `a.blob`, while `a.*` would match every sub-item of item "a"
  * The double star `**` can be used in place of a whole item name to indicate any sequence of one or more item names separated by dots.
-  * For example, the item query `a.**.b` would include any item with the name "b" that has an ancestor with the name "a".
+  * For example, the item query `a.**.b` could include `a.b`, `a.x.b`, `a.x.y.z.b`, and any other item with the name "b" that has an ancestor with the name "a".
