@@ -1,6 +1,6 @@
  * An **item query** looks similar to an item identifier, but it refers to a **set** of items (possibly an empty set) instead of one specific item.
  * An item query is evaluated against a **context item**.
-   * Unless otherwise specified, the context item will be the Universe.
+   * Unless specified otherwise, the context item will be the Universe.
  * An item query consists of a series of **parts** separated by `.` dots.
  * When an item query is evaluated, each part of the query is consulted left-to-right in turn, each generating a set of items based on the previous set of items, and the output set from the final part is the result of the query.
  * The first part of the query starts with an input set that contains one item: the context item.
