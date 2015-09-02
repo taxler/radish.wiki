@@ -4,7 +4,7 @@
  * An item's name must be at least one character long, and may not contain whitespace, or any of the following characters:  
 `. , : ; ! & | ( ) [ ] { } < > " \ / * ? | @ # + =`
  * Each item contains zero or more sub-items.
- * The ancestor items of an item - except the Universe - are its container item and its container item's ancestor items.
+ * The ancestor items of a given item - unless it is the Universe - are its container item and its container item's ancestor items.
  * The Universe has zero ancestor items.
  * An item cannot be one of its own ancestors.
  * The ordering of sub-items contained by a given item is a consistent, predictable sequence.
