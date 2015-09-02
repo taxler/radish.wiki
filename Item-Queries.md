@@ -11,7 +11,7 @@
  * If a query part contains at least one bar `|`, then:
   * ...the query part is split into two - before and after the first `|`;
   * ...both sides are separately evaluated as query parts on the same input set;
-  * ...the combined union of both sides' output sets becomes the final output set.
+  * ...the combined union of both sides' output sets becomes the query part's output set.
  * If a query part contains at least one star symbol `*`, then:
   * ...if the part is `*`, then the output set includes all sub-items of any of the items in the input set;
   * ...if the part is `**`, then the output set includes items that have at least one ancestor in the input set;
