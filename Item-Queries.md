@@ -1,4 +1,4 @@
- * An **item query** is similar to an item identifier, but it refers to a set of items (that may be an empty set) instead of one specific item.
+ * An **item query** looks similar to an item identifier, but it refers to a set of items (that may be an empty set) instead of one specific item.
  * An item query is evaluated against a **context item**.
    * Unless otherwise specified, the context item will be the Universe.
  * An item query consists of a series of **parts** separated by `.` dots.
