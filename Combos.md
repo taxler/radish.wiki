@@ -1,6 +1,6 @@
  * A fundamental kind of action that can be done on items is to make a **combo**.
  * Making a combo involves specifying two items, and optionally a **combo type** and a **priority number**.
- * If no combo type is specified, the default is "`&`".
+ * If no combo type is specified, the default is "`&`", the generic combo.
  * If no priority number is specified, the default is zero.
  * A combo has zero or more associated effects.
  * If two combos' effects are in conflict with each other, the combo with the higher priority number will override one with a lower priority number. If both combos have the same priority number, the one that was made later overrides the one made earlier.
