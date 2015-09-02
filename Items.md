@@ -1,0 +1,12 @@
+ * The Universe is an item.
+ * Each item has a name.
+ * The Universe's name is: `universe`.
+ * An item's name may not contain whitespace or the following characters: `. , : ; & | ( ) [ ] < > " \ / * ? |`
+ * Each item contains zero or more sub-items.
+ * An item may not contain itself as a sub-item, directly or indirectly.
+ * The ordering of sub-items contained by an item is a fixed sequence.
+ * The ordering of sub-items will usually be a [natural sort order](https://en.wikipedia.org/wiki/Natural_sort_order) on the items' names.
+ * The ordering of sub-items may be overridden on a user-directed, per-case basis.
+ * Each item provides a namespace.
+ * The Universe's namespace is the empty string: `​`.
+ * A sub-item's namespace is the containing item's namespace, followed by the sub-item's name, followed by a dot: `.`
