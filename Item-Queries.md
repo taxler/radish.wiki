@@ -4,7 +4,7 @@
  * When an item query is evaluated, each part of the query left-to-right is used in turn to generate a set of items based on the previous set of items, and the final output set from the last part is the result set of the query.
  * The first part of the query starts with a "previous" input set that contains one item: the context item.
  * If a query part is `(self)`, then the output set is the same as the input set.
- * If a query part is `(container)`, then the output set includes the container of every item in the input set.
+ * If a query part is `(container)`, then the output set includes the container of every item in the input set (or at least, every item that _has_ a container).
  * If a query part is a valid item name, then:
   * ...if this is also the _first_ query part, then the output set will include items that both have this name and are sub-items of the context item or any of its ancestors;
   * ...otherwise, the output set includes items that both have this name, and are sub-items of any of the items found in the input set.
