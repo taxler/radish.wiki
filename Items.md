@@ -8,5 +8,8 @@
  * The ordering of sub-items will usually be a [natural sort order](https://en.wikipedia.org/wiki/Natural_sort_order) on the items' names.
  * The ordering of sub-items may be explicitly overridden on a user-directed, per-case basis.
  * Each item provides a namespace.
- * The Universe's namespace is the empty string: `​`
+ * The Universe's namespace is: `universe.​`
  * A sub-item's namespace is the containing item's namespace, followed by the sub-item's name, followed by a dot: `.`
+ * Each item has an id.
+ * The Universe's id is: `universe`
+ * A sub-item's id is the containing item's namespace, followed by the sub-item's name.
