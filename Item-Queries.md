@@ -8,7 +8,7 @@
  * If a query part is `(container)`, then the output set includes the container of every item in the input set (or at least, every item that _has_ a container).
  * If a query part is a valid item name, then:
   * ...if this is also the _first_ query part, then the output set will include items that both have this name and are sub-items of the context item _or any of its ancestors_;
-    * (To override this, and be sure to only include sub-items from the context item, start your query with `(self).subitemname` instead of just `subitemname`.)
+    * (To override this, and be sure to only include sub-items from the context item itself and _not_ any of its ancestors, start your query with `(self).subitemname` instead of just `subitemname`.)
   * ...otherwise, the output set includes items that both have this name, and are sub-items of any of the items found in the input set.
  * If a query part contains at least one bar `|`, then:
   * ...the query part is split into two - before and after the first `|`;
