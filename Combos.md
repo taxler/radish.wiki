@@ -3,7 +3,7 @@
  * If no combo type is specified, the default is "`&`", the generic combo.
  * If no priority number is specified, the default is zero.
  * A combo has zero or more associated effects.
- * If two combos' effects are in conflict with each other, the combo with the higher priority number will override one with a lower priority number. If both combos have the same priority number, the one that was made later overrides the one made earlier.
+ * If two combos' effects are in conflict with each other, the combo with the higher priority number will override one with a lower priority number. If both combos have the same priority number, the one that was made more recently overrides the other.
  * There are two kinds of combo: **long combos** and **short combos**.
  * When you make a long combo, the combo is said to be **formed**, and will remain formed for some period of time until the combo is **broken**.
  * Any effects associated with a long combo are applied when it is formed and will be reversed when it is broken.
