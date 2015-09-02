@@ -13,5 +13,5 @@
  * If a query part contains at least one star symbol `*`, then:
   * ...if the part is `*`, then the output set includes all sub-items of any of the items in the input set;
   * ...if the part is `**`, then the output set includes items that have at least one ancestor in the input set;
-  * ...otherwise, the output set includes items that are both sub-items of any of the items in the input set, and also have a name that matches this query part with each `*` replaced by any sequence of characters.
+  * ...otherwise, the output set includes items that are both sub-items of any of the items in the input set, and also have a name that matches this query part with each `*` replaced by any sequence of characters (including none).
     * For example, a query part `bad*` could include items with names `baddie`, `badger` and `badminton`; the query part `b*l*n` could include items `babylon`, `brooklyn`, `balloon` and `bloodstain`.
