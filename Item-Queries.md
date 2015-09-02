@@ -1,8 +1,9 @@
- * An item query is similar to an item identifier, but it refers to a set of items (that may be an empty set) instead of one specific item.
- * An item query is evaluated against a context item. Unless otherwise specified, the context item will be the Universe.
- * An item query consists of a series of parts separated by `.` dots.
- * When an item query is evaluated, each part of the query left-to-right is used in turn to generate a set of items based on the previous set of items, and the final output set from the last part is the result set of the query.
- * The first part of the query starts with a "previous" input set that contains one item: the context item.
+ * An **item query** is similar to an item identifier, but it refers to a set of items (that may be an empty set) instead of one specific item.
+ * An item query is evaluated against a **context item**.
+   * Unless otherwise specified, the context item will be the Universe.
+ * An item query consists of a series of **parts** separated by `.` dots.
+ * When an item query is evaluated, each part of the query is consulted left-to-right in turn, each generating a set of items based on the previous set of items, and the output set from the final part is the result of the query.
+ * The first part of the query starts with an input set that contains one item: the context item.
  * If a query part is `(self)`, then the output set is the same as the input set.
  * If a query part is `(container)`, then the output set includes the container of every item in the input set (or at least, every item that _has_ a container).
  * If a query part is a valid item name, then:
