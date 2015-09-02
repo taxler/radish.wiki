@@ -13,6 +13,6 @@
  * Each item provides a namespace.
  * The Universe's namespace is: `universe.​`
  * A sub-item's namespace is the containing item's namespace, followed by the sub-item's name, followed by a dot: `.`
- * Each item has an id.
- * The Universe's id is: `universe`
- * A sub-item's id is the containing item's namespace, followed by the sub-item's name.
+ * Each item has an absolute identifier, also known as the item's id.
+ * The Universe's absolute identifier is: `universe`
+ * A sub-item's absolute identifier is the containing item's namespace, followed by the sub-item's name.
