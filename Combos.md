@@ -1,4 +1,4 @@
- * A fundamental form of action that can be performed on items is to make a **combo**.
+ * A fundamental kind of action that can be done on items is to make a **combo**.
  * Making a combo involves specifying two items, and optionally a **combo type** and a **priority number**.
  * If no combo type is specified, the default is "`&`".
  * If no priority number is specified, the default is zero.
