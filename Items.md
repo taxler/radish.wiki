@@ -7,7 +7,7 @@
  * An item may not contain itself as a sub-item, directly or indirectly.
  * The ordering of sub-items contained by an item is a consistent, predictable sequence.
  * The ordering of sub-items will usually be a [natural sort order](https://en.wikipedia.org/wiki/Natural_sort_order) on the items' names.
- * The ordering of sub-items may be explicitly overridden on a user-directed, per-case basis.
+ * The ordering of sub-items may be explicitly modified on a per-case basis.
  * Each item provides a namespace.
  * The Universe's namespace is: `universe.​`
  * A sub-item's namespace is the containing item's namespace, followed by the sub-item's name, followed by a dot: `.`
