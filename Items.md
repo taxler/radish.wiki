@@ -5,7 +5,7 @@
 `. , : ; ! & | ( ) [ ] { } < > " \ / * ? | @ # + =`
  * Each item contains zero or more sub-items.
  * An item may not contain itself as a sub-item, or as a sub-item of a sub-item, and so on.
- * The ordering of sub-items contained by an item is a consistent, predictable sequence.
+ * The ordering of sub-items contained by a given item is a consistent, predictable sequence.
  * The ordering of sub-items will usually be a [natural sort order](https://en.wikipedia.org/wiki/Natural_sort_order) on the items' names.
  * The ordering of sub-items may be explicitly modified on a per-case basis.
  * An item may not directly contain two different sub-items with the same name.
