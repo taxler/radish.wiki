@@ -20,6 +20,9 @@
   * ...both sides are separately evaluated as query parts on the same input set;
   * ...the combined union of both sides' output sets becomes the query part's output set.
  * Note that the item query `a.b.c` can be thought of as equivalent to:  
-`.(self)|(descendants).a.b.c`
- * To get the set of items that are "in scope" from the context item, in the same sense as with relative identifiers, you can use:  
-`.(self)|(ancestors).item_name`
+`.(self)|(descendants).a.b.c`  
+...and the item query `.a.b.c` as equivalent to:  
+`.(self).a.b.c`
+ * To get the set of items that are "in scope" to be referred to by name by relative identifiers for the context item, you can use:  
+`.(self)|(ancestors).*`  
+Note that this might include items that would be hidden from a relative identifier by an item from a more closely nested scope.
