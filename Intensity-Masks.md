@@ -17,7 +17,7 @@
    * Applying a **transform matrix**: causing the mask to be moved, rotated, scaled or skewed.
 
 ### Intensity Threshold Masks
- * An **intensity threshold mask** is an intensity mask with a **threshold value** that turns the grayscale mask into a black-and-white, binary true/false mask.
+ * An **intensity threshold mask** is an intensity mask coupled with a **threshold value** that turns the grayscale mask into a black-and-white, binary true/false mask.
  * The threshold value is the minimum value to be considered "true".
  * By default the threshold value will be 50%.
  * Setting the threshold value to 100% will mean that only 100% intensity will be considered "true", and anything less - even 99% - will be considered "false".
