@@ -1,6 +1,6 @@
  * An **item query** looks similar to an item identifier, but it refers to a **set** of items (possibly an empty set) instead of one specific item.
  * An item query is evaluated against a **context item**.
-   * Unless specified otherwise, the context item will be the Universe.
+   * If no context item is specified, it will be the Universe.
  * With item queries we have a concept of **partial names**, which are otherwise-valid item names where the star symbol `*` can be used as a _wildcard_ in place of any sequence of characters (including none at all).
    * For example, the partial name `b*b` would mean an item with any name that starts and ends with a lower-case `b`, like `bob`, `bib` and `blob`.
    * In particular, the partial name `*` will match an item with any name at all.
