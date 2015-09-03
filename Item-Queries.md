@@ -5,7 +5,7 @@
    * For example, the partial name `b*b` would mean an item with any name that starts and ends with a lower-case `b`, like `bob`, `bib` and `blob`.
    * In particular, the partial name `*` will match an item with any name at all.
  * An item query can be broken down into a series of **query parts**, each of which take in a set of items as input and generate a set of items as output.
- * The output from each part is the input for the next part, until the final part where the output set is used as the overall result.
+* The output from each part is the input for the next part, moving left-to-right until the final part where the output set is used as the overall result.
  * If an item query begins with an item name/partial name, then this is a special case where the starting set will be all items that both match this name and have the context item as an _ancestor_. The rest of the query is evaluated as a series of query parts based on this starting set.
    * If you want to only match sub-items of the context item (and not sub-items of sub-items, etc.) then just add a dot `.` to the beginning of the query.
  * If the item query begins with a dot `.`, then the starting set will contain only the context item itself, and the whole query will be evaluated as a series of query parts.
