@@ -1,6 +1,6 @@
  * As opposed to absolute identifiers, a **relative identifier** identifies an item in relation to a given **context item**.
- * If a relative identifier is "`(self)`", then it refers to the context item itself.
- * If a relative identifier is "`(container)`", then it refers to the item that contains the context item.
+ * If a relative identifier is "`(self)`" or "`.(self)`", then it refers to the context item itself.
+ * If a relative identifier is "`(container)`" or "`.(container)`", then it refers to the item that contains the context item.
  * If a relative identifier is a valid item name, then:
   * ...if it is the name of one of the context item's sub-items, it refers to that sub-item;
   * ...otherwise - unless the context item is the Universe - re-apply this relative identifier, shifting the context "one level up", from this item to its containing item.
