@@ -1,4 +1,4 @@
-* The *local transform matrix* is a fundamental property of an item.
+* The **local transform matrix** is a fundamental property of an item.
 * An item's local transform matrix describes its position, rotation angle, scaling factors, and/or skew factors in 2D space.
 * Every item except the Universe has an *origin item*. This is the item that the local transform is relative to - so that, for example, if an item's local position is at `(50, 50)` and its origin item's position is at `(25, 25)`, the position it will actually appear at is `(75, 75)`.
 * The origin item must be one of the item's ancestors, usually its direct container.
