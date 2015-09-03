@@ -25,4 +25,4 @@
 `.(self).a.b.c`
  * To get the set of items that are "in scope" to be referred to by name by relative identifiers for the context item, you can use:  
 `.(self)|(ancestors).*`  
-Note that this might include items that would be hidden from a relative identifier by an item from a more closely nested scope.
+Note that this might include items that would be hidden from a relative identifier by an item with the same name from a more closely nested scope.
