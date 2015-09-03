@@ -8,13 +8,12 @@
    * ...from a [shape path](Shape Paths) such that any pixel fully enclosed by the path is 100% intensity, any pixel outside the path is 0% intensity. The edges of the shape will usually not be anti-aliased.
    * ...from the definition of a linear or radial gradient.
  * An intensity mask can also be derived from existing masks:
+   * Applying a **transform matrix** to a mask: The contents of the original mask will be moved, rotated, scaled or skewed.
    * **Inverting** a mask: The intensity of each pixel is subtracted from 100%, so 0% becomes 100%, 100% to 0%, 25% to 75%, and so on.
-   * **Adding** an intensity value to a mask: Every pixel is increased by this amount, clamped to 100%.
    * **Adding** 2 masks: Each pixel is the sum of the two source pixels at the same position, clamped to 100%.
-   * **Multiplying** a mask by an intensity value: Each pixel is multiplied by this factor.
    * **Multiplying** 2 masks: Each pixel is the result of multiplying the two source pixels.
    * **Subtracting** 2 masks: The same as multiplying mask A by an inverted version of mask B.
-   * Applying a **transform matrix**: causing the mask to be moved, rotated, scaled or skewed.
+ * Adding/multiplying/subtracting a mask by/from an intensity factor (like 50%) should be considered the same as doing so with a mask that has that intensity value for every pixel.
 
 ### Intensity Threshold Masks
  * An **intensity threshold mask** is an intensity mask coupled with a **threshold value** that turns the grayscale mask into a black-and-white, binary true/false mask.
