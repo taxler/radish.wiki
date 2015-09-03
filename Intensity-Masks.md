@@ -4,8 +4,8 @@
  * The **full intensity mask** is a predefined mask in which all pixels are white.
  * An intensity mask can be created...
    * ...for a given intensity value, such that every pixel has that intensity.
-   * ...from a semitransparent bitmap by extracting the alpha channel as a grayscale image. Pixels beyond the edges of the bitmap will all be black.
-   * ...from an opaque bitmap by converting the image to grayscale. Pixels beyond the edges of the bitmap will all be black.
+   * ...from a bitmap by converting the image to grayscale. Pixels beyond the edges of the bitmap will all be black.
+   * ...from a bitmap by extracting the alpha channel as a grayscale image. Pixels beyond the edges of the bitmap will all be black.
    * ...from a [shape path](Shape Paths) such that any pixel fully enclosed by the path is 100% intensity, any pixel outside the path is 0% intensity. The edges of the shape will usually not be anti-aliased.
    * ...from the definition of a linear or radial gradient.
  * An intensity mask can also be derived from existing masks:
