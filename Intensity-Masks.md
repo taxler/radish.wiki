@@ -8,7 +8,7 @@
    * ...from a [shape path](Shape Paths) such that any pixel fully enclosed by the path is 100% intensity, any pixel outside the path is 0% intensity. The edges of the shape will usually not be anti-aliased.
    * ...from the definition of a linear or radial gradient.
  * An intensity mask can also be derived from existing masks:
-   * **Inverting** a mask: The intensity of each pixel is subtracted from 100% - 0% becomes 100%, 100% to 0%, 25% to 75%, and so on.
+   * **Inverting** a mask: The intensity of each pixel is subtracted from 100%, so 0% becomes 100%, 100% to 0%, 25% to 75%, and so on.
    * **Adding** an intensity value to a mask: Every pixel is increased by this amount, clamped to 100%.
    * **Adding** 2 masks: Each pixel is the sum of the two source pixels at the same position, clamped to 100%.
    * **Multiplying** a mask by an intensity value: Each pixel is multiplied by this factor.
