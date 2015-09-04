@@ -1,6 +1,6 @@
 * The **resolution box** of an item is a property that describes the width & height of the graphical area that it expects to be seen in.
-* The resolution box is expressed in the form "(width)x(height)", e.g. `640x480` or `1366x768`.
-* An item's resolution box may also be `any`, which means the item has no expectation about the size of the context and should just be shown at its natural size.
+* An item's resolution box is expressed in the form "(width)x(height)", e.g. `640x480` or `1366x768`.
+* An item's resolution box can also be `any`, which means the item has no expectation about the size of the context and should just be shown at its natural size.
 * The resolution box of the Universe is `any` by default.
 * If an item does not specify its own resolution, this property is inherited from the item's container.
 * Setting a resolution also implies the **aspect ratio** property of the item.
