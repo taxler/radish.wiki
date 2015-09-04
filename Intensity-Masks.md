@@ -30,7 +30,8 @@
  * If the item represents a bitmap image, then:
    * ...if the image has an alpha channel, the clickable mask will be that alpha channel converted to a grayscale image;
    * ...otherwise, the clickable mask will be a rectangle of the same width and height of the bitmap, as a [shape path](Shape Paths).
- * The item property **visible** is an intensity mask. It indicates which pixels are considered "part of the item" when the item is rendered to screen, therefore potentially obscuring other item(s) from being seen.
+ * The item property **visible** is an intensity mask.
+ * The visible mask indicates which pixels are considered "part of the item" when the item is rendered to screen, therefore potentially obscuring other item(s) from being seen.
  * By default, the visible mask of an item will be the addition of the visible masks of every sub-item contained by the item, or the zero intensity mask if there are no sub-items.
  * If the item represents a bitmap image, then:
    * ...if the image has an alpha channel, the visible mask will be that alpha channel converted to a grayscale image;
