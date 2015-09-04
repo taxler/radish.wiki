@@ -7,7 +7,7 @@
 * The aspect ratio is expressed in the form "(horizontal):(vertical)", for example, `4:3` for resolution `800x600` (or `320x240`, or `1024x768`...)
 
 ### How Display Properties of the Universe Affect the Host Window
-* If the resolution of the Universe is `any`:
+* If the resolution box of the Universe is "`any`":
  * ...the position co-ordinate in the top-left corner of the window area is `(0, 0)`;
  * ...the position co-ordinate in the bottom-right corner is the same as the window area's width & height, in pixels.
 * If the resolution of the Universe is set to a box size:
