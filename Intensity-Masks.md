@@ -24,7 +24,8 @@
  * Setting the threshold value to greater than 100% will mean that every pixel in the mask will be "false".
 
 ### Intensity Masks as Item Properties
- * The item property **clickable** is an intensity threshold mask. It indicates which pixels are considered "part of the item" when the mouse hovers over it, therefore potentially obscuring other item(s) from being clicked on.
+ * The item property **clickable** is an intensity threshold mask.
+ * The clickable mask indicates which pixels are considered "part of the item" when the mouse hovers over it, therefore potentially obscuring other item(s) from being clicked on.
  * By default, the clickable mask of an item will be the addition of the clickable masks of every sub-item contained by the item, or the zero intensity mask if there are no sub-items.
  * If the item represents a bitmap image, then:
    * ...if the image has an alpha channel, the clickable mask will be that alpha channel converted to a grayscale image;
