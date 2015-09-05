@@ -6,7 +6,7 @@
  * These are useful for folders that contain material that are useful to the designer to be kept closeby, but cannot be directly used by the system - like design documents, Photoshop files, Audacity projects, and so on.
  * They are also useful for quick notes or comments that are short enough to fit in a filename, using an empty file called something like:  
 `[[ Remember to add more mystery to this location ]].txt`
-* Any file or folder in an item folder that does not have a valid item definition filename and does not start with a double square bracket `[[` is reported as an error by the system.
+* Any file or folder in an item folder that does not have a valid item definition filename and does not start with a double square bracket `[[` is reported as an error by the system, and should be moved or renamed.
 * The **Universe folder** is an item folder named `universe` that represents the Universe.
 * The Universe folder is a sub-folder of the project folder.
 * The item that an item folder represents is called the **folder item**.
