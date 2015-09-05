@@ -20,6 +20,6 @@
  * ...the rest of the filename is itself interpreted as an item definition filename;
  * ...the contents of the parentheses are interpreted as an item modifier;
  * ...the item modifier is applied to the item referred to by the first part;
- * ...the original item definition filename refers to the modified item.
+ * ...the original item definition filename refers to the item that was modified.
 * If a folder has an item definition filename, it is an item folder where the folder item is the item referred to by the filename.
 * An item definition filename is similar to a relative identifier, with the containing folder item as the context item.
