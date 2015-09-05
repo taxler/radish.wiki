@@ -1,9 +1,9 @@
 * An **item folder** is a folder on the filesystem that represents an item.
 * An **item definition filename** is a name for a file or folder that is, in itself, used to define the structure, name and properties for one or more items.
 * In an item folder, each file and sub-folder that has a valid item definition filename is automatically used in this way.
-* The exception to this is any file and folder with a name that starts with a _double square bracket_ `[[` which gets completely ignored by the system.
+* In addition, any file and sub-folder with a name that starts with a _double square bracket_ `[[` gets completely ignored by the system.
  * They usually also end with a double square bracket `]]` by convention, but this is not strictly necessary.
- * These are useful for folders that contain material that are useful to the designer to be kept closeby, but cannot be directly used by the system - like design documents, Photoshop files, Audacity projects, and so on.
+ * These are useful for folders that contain material that are useful to keep close to the item files, but cannot be directly used by the system - like design documents, Photoshop files, Audacity projects, and so on.
  * They are also useful for quick notes or comments that are short enough to fit in a filename, using an empty file called something like:  
 `[[ Remember to add more mystery to this location ]].txt`
 * Any file or folder in an item folder that does not have a valid item definition filename and does not start with a double square bracket `[[` is reported as an error by the system, and should be moved or renamed.
