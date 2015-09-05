@@ -16,7 +16,7 @@
  * ...the rest of the filename is itself interpreted as an item definition filename;
  * ...the item referred to by this has a sub-item, with the name given after the dot `.`;
  * ...the original item definition filename refers to this sub-item.
-* If an item definition filename ends with a dot `.` followed by a _balanced pair_ of `(` parentheses `)`, then:
+* If an item definition filename ends with a dot `.` followed by a _balanced pair_ of parentheses `(` `)`, then:
  * ...the rest of the filename is itself interpreted as an item definition filename;
  * ...the contents of the parentheses are interpreted as an item modifier;
  * ...the item modifier is applied to the item referred to by the first part;
