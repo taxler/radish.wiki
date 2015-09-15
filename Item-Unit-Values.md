@@ -38,18 +38,19 @@
 * If a JSON value is `null`, this is also appended to `extra_json_fields`, with a key of `=`.
 
 ### XML
+* If the xml root element does not explicitly set its namespace, implicitly add `xmlns="radish:item"` to it.
 * A sub-item with the name "sub-item" exists:
- * `<self xmlns="radish:item"> <sub_item/> </self>`
+ * `<self> <sub_item/> </self>`
 * A sub-item with the name "sub-item" exists, and has the number `3` as its unit value:
- * `<self xmlns="radish:item"> <sub_item>3</sub_item> </self>`
- * `<self xmlns="radish:item"> <sub_item self="3"/> </self>`
- * `<self xmlns="radish:item" item_name="3"/>`
+ * `<self> <sub_item>3</sub_item> </self>`
+ * `<self> <sub_item self="3"/> </self>`
+ * `<self sub_item="3"/>`
 * A sub-item with the name "sub-item" exists, and has the text string "`3`" as its unit value:
- * `<self xmlns="radish:item" sub_item="^3" />`
- * `<self xmlns="radish:item" xmlns:text="radish:text" text:sub_item="3" />`
+ * `<self sub_item="^3" />`
+ * `<self xmlns:text="radish:text" text:sub_item="3" />`
 * A sub-item with the name "sub-item" exists, and has the item query "`a.b.c`" as its unit value:
- * `<self xmlns="radish:item" sub_item="[a.b.c]" />`
- * `<self xmlns="radish:item" xmlns:query="radish:query" query:sub_item="a.b.c" />`
+ * `<self sub_item="[a.b.c]" />`
+ * `<self xmlns:itemquery="radish:itemquery" itemquery:sub_item="a.b.c" />`
 * Any attribute or node (except whitespace and comments) that does not have a namespace URI in the `radish:` scheme is added to the item's `extra_xml_nodes` collection.
 * Each entry in `extra_xml_nodes` has the node type, name, value and namespace URI.
  * Node type is one of `attribute`, `element`, `text` or `cdata`.
