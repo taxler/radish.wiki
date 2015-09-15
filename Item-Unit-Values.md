@@ -56,3 +56,11 @@
 * Each entry in `extra_xml_nodes` has the node type, name, value and namespace URI.
  * Node type is one of `attribute`, `element`, `text` or `cdata`.
  * The node value of an element will be its own set of nodes, otherwise it will be a text string.
+
+### YAML
+* Values of tag `tag:yaml.org,2002:bool` are treated as `true`/`false` values.
+* Values of tag `tag:yaml.org,2002:int` or `tag:yaml.org,2002:float` are treated as number values.
+* Values of tag `tag:yaml.org,2002:str` are treated as text strings.
+* The local tag prefix `tag:radish:itemquery` can be used to signify an item query value.
+* The default primary namespace of documents is `tag:radish:`.
+* Values of all other tags are added to the item's `extra_yaml_values` collection.
