@@ -39,6 +39,7 @@
 
 ### XML
 * If the xml root element does not explicitly set its namespace, either through an `xmlns` default namespace attribute or `xmlns:(prefix)` where *(prefix)* is the root element's prefix, implicitly add `xmlns="radish:item"` to it.
+* If the xml root element's name is not "self" or the name of the item, maybe show a warning somewhere that this name is going to be ignored .
 * A sub-item with the name "sub-item" exists:
  * `<self> <sub_item/> </self>`
 * A sub-item with the name "sub-item" exists, and has the number `3` as its unit value:
