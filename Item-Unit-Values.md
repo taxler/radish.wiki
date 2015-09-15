@@ -58,9 +58,19 @@
  * The node value of an element will be its own set of nodes, otherwise it will be a text string.
 
 ### YAML
-* Values of tag `tag:yaml.org,2002:bool` are treated as `true`/`false` values.
-* Values of tag `tag:yaml.org,2002:int` or `tag:yaml.org,2002:float` are treated as number values.
-* Values of tag `tag:yaml.org,2002:str` are treated as text strings.
-* Values of tag `tag:radish:itemquery` are treated as item query strings.
-* The default primary namespace of documents is `tag:radish:`. This means the local tag prefix `!itemquery` can be used, unless the document specifies its own default primary namespace.
+* If no primary namespace is specified for a document, it is implicitly set to `tag:radish:`
+ * This means the local tag prefix e.g. `!itemquery` can be used
+* How YAML container tags map to item structure:
+ * `tag:yaml.org,2002:map` &rarr;
+  * Each key tagged `tag:yaml.org,2002:str` where the content is a valid item name means the value represents a sub-item with that name;
+  * Each key tagged `tag:radish:self` (should have no content at all) means the value represents this item's own unit value;
+  * A key with any other tag means the key/value pair is added to the context item's `extra_yaml_values` collection.
+ * `tag:yaml.org,2002:seq` &rarr; equivalent to a map where each element's key is `!<tag:yaml.org,2002:str> "1"`, `!<tag:yaml.org,2002:str> "2"` etc.
+* How YAML value tags map to item unit values:
+ * `tag:yaml.org,2002:bool` &rarr; `true` / `false`
+ * `tag:yaml.org,2002:int`, `tag:yaml.org,2002:float` &rarr; number
+ * `tag:yaml.org,2002:str` &rarr; text
+ * `tag:radish:itemquery` &rarr; item query string
+ * All other tags: 
+* tag:yaml.org,2002:map
 * Values of all other tags are added to the item's `extra_yaml_values` collection.
