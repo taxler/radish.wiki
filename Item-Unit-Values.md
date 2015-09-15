@@ -16,6 +16,14 @@
  * If an indicator string is "`true`" or "`false`" then it indicates the obvious unit value, `true` or `false`;
  * If an indicator string can be parsed as a number (e.g. `3.5` or `-10`) then it indicates this number value;
  * Otherwise, the indicator string is used in its entirety as a literal string.
+* An item can have a **unit value lock**:
+ * A **type lock** will only allow the item's unit value to be a value of the specified type, e.g. must be a number.
+ * A **whitelist lock** will only allow the item's unit value to be one of a fixed list of values.
+ * A **blacklist lock** will not allow the item's unit value to be any of a fixed list of values.
+ * A **boundary lock** will compare to a reference value, and will only allow a value if it is more `>`, less `<`, more-or-equal `>=` or less-or-equal `<=`. 
+* An item can have a **unit type** property, but only if its unit value is a number.
+ * A unit type has a name (`millisecond`, `dollar`), a plural (`milliseconds`, `dollars`) and one or more format strings (`(x)ms`, `$(x)`)
+ * A unit type can also specify conversions to other unit types, e.g. seconds to milliseconds by multiplying by 1000.
 
 ### JSON
 * JSON values correspond to unit values in the following way:
