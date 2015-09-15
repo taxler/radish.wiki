@@ -36,3 +36,9 @@
  * `[1, 2, 3]` &rarr; identical to `{"1": 1, "2": 2, "3": 3}`.
 * If a JSON object key is not `=`, `->` or a valid item name, the key/value pair is added to the item's `extra_json_fields` collection.
 * If a JSON value is `null`, this is also appended to `extra_json_fields`, with a key of `=`.
+
+### XML
+* `<item:self xmlns:item="radish:item"><item:item_name/></item:self>` &rarr; a sub-item of the name "item_name" exists.
+* `<item:self xmlns:item="radish:item"><item:item_name>3</item:item_name></item:self>` &rarr; a sub-item of the name "item_name" exists and has the unit value `3`.
+* `<item:self xmlns:item="radish:item"><item:item_name item:self="3"/></item:self>` &rarr; a sub-item of the name "item_name" exists and has the unit value `3` (alternate form 1).
+* `<item:self xmlns:item="radish:item" item:item_name="3"/>` &rarr; a sub-item of the name "item_name" exists and has the unit value `3` (alternate form 2).
