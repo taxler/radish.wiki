@@ -62,5 +62,5 @@
 * Values of tag `tag:yaml.org,2002:int` or `tag:yaml.org,2002:float` are treated as number values.
 * Values of tag `tag:yaml.org,2002:str` are treated as text strings.
 * Values of tag `tag:radish:itemquery` are treated as item query strings.
-* The default primary namespace of documents is `tag:radish:`. This means the local tag prefix `!itemquery` can be used.
+* The default primary namespace of documents is `tag:radish:`. This means the local tag prefix `!itemquery` can be used, unless the document specifies its own default primary namespace.
 * Values of all other tags are added to the item's `extra_yaml_values` collection.
