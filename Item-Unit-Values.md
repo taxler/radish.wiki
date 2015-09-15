@@ -7,9 +7,10 @@
    * the default implementation of this method will *always* return `true`.
  * the truth value for text is found by consulting the item method `is_text_true()`;
    * the default implementation of this method will *always* return `true`.
- * an item query will always have a truth value of `true` if the query matches the item itself;
- * an item query will always have a truth value of `false` if the query matches no items at all;
- * otherwise, an item query has a truth value of `true` if *at least one* of its matched items have a truth value of `true`, otherwise `false`.
+ * an item query will always have a truth value of:
+   * `true` if the query matches the item itself;
+   * `true` if *at least one* of its matched items has a truth value of `true`;
+   * otherwise `false`.
 * A unit item can be described with a **unit value indicator string**:
  * If the first character of an indicator string is a caret `^` then the rest of the unit string is interpreted as a literal string;
  * If an indicator string is enclosed in `[` square brackets `]` then the part between these characters is interpreted as an item query;
