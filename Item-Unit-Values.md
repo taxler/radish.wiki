@@ -61,8 +61,8 @@
 * If no primary namespace is specified for a document, it is implicitly set to `tag:radish:`
  * This means the local tag prefix e.g. `!itemquery` can be used
 * For a `tag:yaml.org,2002:map` mapping:
- * Each key tagged `tag:yaml.org,2002:str` where the content is a valid item name means the value represents a sub-item with that name;
- * Each key tagged `tag:radish:self` (should have no content at all) means the value represents this item's own unit value;
+ * Where a key is tagged `tag:yaml.org,2002:str` and the key content is a valid item name, the value represents a sub-item with that name;
+ * Where the key is tagged `tag:radish:self` (ignoring the key content - if it has any, maybe warn the user somewhere that it is being ignored), the value represents this item's own unit value;
  * A key with any other tag means the key/value pair is added to the context item's `extra_yaml_values` collection.
 * For a `tag:yaml.org,2002:seq` sequence:
  * Equivalent to a map where each element's key is `!<tag:yaml.org,2002:str> "1"`, `!<tag:yaml.org,2002:str> "2"` etc.
