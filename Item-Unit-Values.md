@@ -38,7 +38,7 @@
 * If a JSON value is `null`, this is also appended to `extra_json_fields`, with a key of `=`.
 
 ### XML
-* If the xml root element does not explicitly set its namespace, either through an `xmlns` attribute or `xmlns:(prefix)` where (prefix) is the root element's prefix, implicitly add `xmlns="radish:item"` to it.
+* If the xml root element does not explicitly set its namespace, either through an `xmlns` default namespace attribute or `xmlns:(prefix)` where *(prefix)* is the root element's prefix, implicitly add `xmlns="radish:item"` to it.
 * A sub-item with the name "sub-item" exists:
  * `<self> <sub_item/> </self>`
 * A sub-item with the name "sub-item" exists, and has the number `3` as its unit value:
