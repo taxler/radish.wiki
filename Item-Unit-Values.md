@@ -9,8 +9,8 @@
    * the default implementation of this method will *always* return `true`.
  * an item query will always have a truth value of:
    * `true` if the query matches the item itself;
-   * `true` if *at least one* of its matched items has a truth value of `true`;
-   * otherwise `false`.
+    * `true` if *at least one* of its matched items has a truth value of `true`;
+    * otherwise `false`.
 * A unit item can be described with a **unit value indicator string**:
  * If the first character of an indicator string is a caret `^` then the rest of the unit string is interpreted as a literal string;
  * If an indicator string is enclosed in `[` square brackets `]` then the part between these characters is interpreted as an item query;
