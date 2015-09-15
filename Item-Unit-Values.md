@@ -1,16 +1,16 @@
 * Each item has a **unit value**.
 * A unit value can be `true`, `false`, a number, a line of text, a block of text (i.e. many lines), or an item query.
 * By default, an item's unit value is `true`.
-* Each unit value has a corresponding **truth value**:
- * the unit values `true` & `false` correspond to the same thing as truth values;
- * the truth value for numbers is found by consulting the item method `is_number_true()`;
-   * the default implementation of this method will *always* return `true`.
- * the truth value for text is found by consulting the item method `is_text_true()`;
-   * the default implementation of this method will *always* return `true`.
- * an item query will always have a truth value of:
-   * `true` if the query matches the item itself;
-    * `true` if *at least one* of its matched items has a truth value of `true`;
-    * otherwise `false`.
+* Each unit value has a corresponding **truth value**.
+* The unit values `true` & `false` correspond to the same thing as truth values.
+* The truth value for numbers is found by consulting the item method `is_number_true(value)`.
+* The default implementation of `is_number_true(value)` will *always* return `true`.
+* The truth value for text is found by consulting the item method `is_text_true(value)`.
+* The default implementation of `is_text_true(value)` will *always* return `true`.
+* An item query's truth value will be:
+ * `true` if the query matches *the item itself*;
+ * `true` if *at least one* of its matched items has a truth value of `true`;
+ * otherwise, `false`.
 * A unit item can be described with a **unit value indicator string**:
  * If the first character of an indicator string is a caret `^` then the rest of the unit string is interpreted as a literal string;
  * If an indicator string is enclosed in `[` square brackets `]` then the part between these characters is interpreted as an item query;
