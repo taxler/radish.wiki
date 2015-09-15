@@ -40,7 +40,7 @@
 ### XML
 * `<self xmlns="radish:item"><sub_item/></self>` &rarr; a sub-item of the name "sub_item" exists.
 * `<self xmlns="radish:item"><sub_item>3</sub_item></self>` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3`.
-* `<self xmlns="radish:item"><sub_item self="3"/></self>``` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3` *(alternate form 1)*.
+* `<self xmlns="radish:item"><sub_item self="3"/></self>` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3` *(alternate form 1)*.
 * `<self xmlns="radish:item" item_name="3"/>` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3` *(alternate form 2)*.
 * `<self xmlns="radish:item"><![CDATA[3]]></self>` &rarr; forcing the value of be a string, as it would otherwise be interpreted as a number.
 * `<self xmlns="radish:item" xmlns:text="radish:text" text:self="3" />` &rarr; forcing the value of be a string, as it would otherwise be interpreted as a number *(alternative form)*.
