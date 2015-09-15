@@ -1,0 +1,30 @@
+* Each item has a **unit value**.
+* A unit value can be `true`, `false`, a number, a line of text, a block of text (i.e. many lines), or an item query.
+* By default, an item's unit value is `true`.
+* Each unit value has a corresponding **truth value**:
+ * the unit values `true` & `false` correspond to the same thing as truth values;
+ * the truth value for numbers is found by consulting the item method `is_number_true()`;
+   * the default implementation of this method will *always* return `true`.
+ * the truth value for text is found by consulting the item method `is_text_true()`;
+   * the default implementation of this method will *always* return `true`.
+ * an item query will always have a truth value of `true` if the query matches the item itself;
+ * an item query will always have a truth value of `false` if the query matches no items at all;
+ * otherwise, an item query has a truth value of `true` if *any* of its matched items have a truth value of `true`, or `false` if *all* of its matched items have a truth value of `false`.
+* A unit item can be described with a **unit value indicator string**:
+ * If the first character of an indicator string is a caret `^` then the rest of the unit string is interpreted as a literal string;
+ * If an indicator string is enclosed in `[` square brackets `]` then the part between these characters is interpreted as an item query;
+ * If an indicator string is "`true`" or "`false`" then it indicates the obvious unit value, `true` or `false`;
+ * If an indicator string can be parsed as a number (e.g. `3.5` or `-10`) then it indicates this number value;
+ * Otherwise, the indicator string is used in its entirety as a literal string.
+
+### JSON
+* JSON values correspond to unit values in the following way:
+ * `true`, `false`, *(string)*, *(number)* &rarr; unit value same as the JSON value;
+ * `{"=": 3}` &rarr; same as `3` on its own;
+ * `{"->": "item.query.string"}` &rarr; item query for the given string.
+* JSON structure corresponds to item structure in the following way:
+ * `{"item_name": {}}` &rarr; a sub-item of name "item_name" exists.
+ * `{"item_name": 3}` &rarr; a sub-item of name "item_name" exists and has the unit value 3.
+ * `[1, 2, 3]` &rarr; identical to `{"1": 1, "2": 2, "3": 3}`.
+* If a JSON object key is not `=`, `->` or a valid item name, the key/value pair is added to the item's `extra_json_fields` collection.
+* If a JSON value is `null`, this is also appended to `extra_json_fields`, with a key of `=`.
