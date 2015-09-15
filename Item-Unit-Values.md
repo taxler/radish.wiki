@@ -38,7 +38,9 @@
 * If a JSON value is `null`, this is also appended to `extra_json_fields`, with a key of `=`.
 
 ### XML
-* `<item:self xmlns:item="radish:item"><item:item_name/></item:self>` &rarr; a sub-item of the name "item_name" exists.
-* `<item:self xmlns:item="radish:item"><item:item_name>3</item:item_name></item:self>` &rarr; a sub-item of the name "item_name" exists and has the unit value `3`.
-* `<item:self xmlns:item="radish:item"><item:item_name item:self="3"/></item:self>` &rarr; a sub-item of the name "item_name" exists and has the unit value `3` (alternate form 1).
-* `<item:self xmlns:item="radish:item" item:item_name="3"/>` &rarr; a sub-item of the name "item_name" exists and has the unit value `3` (alternate form 2).
+* `<self xmlns="radish:item"><sub_item/></self>` &rarr; a sub-item of the name "sub_item" exists.
+* `<self xmlns="radish:item"><sub_item>3</sub_item></self>` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3`.
+* `<self xmlns="radish:item"><sub_item self="3"/></self>``` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3` *(alternate form 1)*.
+* `<self xmlns="radish:item" item_name="3"/>` &rarr; a sub-item of the name "sub_item" exists and has the unit value `3` *(alternate form 2)*.
+* `<self xmlns="radish:item"><![CDATA[3]]></self>` &rarr; forcing the value of be a string, as it would otherwise be interpreted as a number.
+* `<self xmlns="radish:item" xmlns:text="radish:text" text:self="3" />` &rarr; forcing the value of be a string, as it would otherwise be interpreted as a number *(alternative form)*.
