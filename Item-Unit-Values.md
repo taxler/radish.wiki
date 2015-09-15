@@ -62,9 +62,9 @@
  * This means the local tag prefix e.g. `!itemquery` can be used
 * How YAML container tags map to item structure:
  * `tag:yaml.org,2002:map` &rarr;
-  * Each key tagged `tag:yaml.org,2002:str` where the content is a valid item name means the value represents a sub-item with that name;
-  * Each key tagged `tag:radish:self` (should have no content at all) means the value represents this item's own unit value;
-  * A key with any other tag means the key/value pair is added to the context item's `extra_yaml_values` collection.
+   * Each key tagged `tag:yaml.org,2002:str` where the content is a valid item name means the value represents a sub-item with that name;
+   * Each key tagged `tag:radish:self` (should have no content at all) means the value represents this item's own unit value;
+   * A key with any other tag means the key/value pair is added to the context item's `extra_yaml_values` collection.
  * `tag:yaml.org,2002:seq` &rarr; equivalent to a map where each element's key is `!<tag:yaml.org,2002:str> "1"`, `!<tag:yaml.org,2002:str> "2"` etc.
 * How YAML value tags map to item unit values:
  * `tag:yaml.org,2002:bool` &rarr; `true` / `false`
