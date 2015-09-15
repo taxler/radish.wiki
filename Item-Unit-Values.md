@@ -32,8 +32,8 @@
  * `{"=": 3}` &rarr; same as `3` on its own;
  * `{"->": "item.query.string"}` &rarr; item query for the given string.
 * JSON structure corresponds to item structure in the following way:
- * `{"item_name": {}}` &rarr; a sub-item of name "item_name" exists.
- * `{"item_name": 3}` &rarr; a sub-item of name "item_name" exists and has the unit value 3.
+ * `{"sub_item": {}}` &rarr; a sub-item of name "sub_item" exists.
+ * `{"sub_item": 3}` &rarr; a sub-item of name "sub_item" exists and has the unit value 3.
  * `[1, 2, 3]` &rarr; identical to `{"1": 1, "2": 2, "3": 3}`.
 * If a JSON object key is not `=`, `->` or a valid item name, the key/value pair is added to the item's `extra_json_fields` collection.
 * If a JSON value is `null`, this is also appended to `extra_json_fields`, with a key of `=`.
