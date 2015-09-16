@@ -32,7 +32,7 @@ If you want to use a unit value indicator string, use this construction:
 
 The object with the `"!"` key should not include any other key/value pairs.
 
-Instead of `"!"` you can specify the name one of the specialized, text-based unit value types:
+Instead of `"!"` you can specify the name of one of the specialized, text-based unit value types:
 
 * `"!query"`
 * `"!path"`
