@@ -2,6 +2,8 @@ This is the simplest item data document:
 
     <self/>
 
+It's also useless, providing no information about the item at all.
+
 ### Unit Value
 
 To specify the [[unit value|Item Unit Values]] of an item, use a unit item indicator string as the text content:
@@ -16,25 +18,23 @@ It is an error to have both a `self` attribute and text content on the same item
 
 To force the unit value to be interpreted in a particular way, add an `xmlns:(prefix)` for the content type's namespace value, i.e.:
 
-* `radish:item/text`
-* `radish:item/number`
-* `radish:item/boolean`
-* `radish:item/query`
-* `radish:item/shape-path`
+* `xmlns:text="radish:item/text"`
+* `xmlns:number="radish:item/number"`
+* `xmlns:boolean="radish:item/boolean"`
+* `xmlns:query="radish:item/query"`
+* `xmlns:path="radish:item/shape-path"`
 
-...and then use this prefix on the `self` attribute:
+...and then use this prefix on the element itself:
 
-    <self xmlns:text="radish:item/text" text:self="3000" />
+    <text:self xmlns:text="radish:item/text">3000</self>
 
 This example will set the unit value to "3000" as text, instead of 3000 as a number.
 
 Note that you only need to set the `xmlns:text` attribute once, on the root element, and then the `text:` prefix can be used throughout the document. (There's no harm in setting it on every element where the prefix is used, if you want to, though.)
 
-To set the unit value content type for the element text content instead of `self` attribute, make sure the `xmlns:override="radish:override"` attribute is set, and then set the `override:contentns` attribute to the content type namespace:
+Similarly, to set the unit value content type for the `self` attribute instead of the element text content:
 
-    <self
-      xmlns:override="radish:override"
-      override:contentns="radish:item/text">3000</self>
+    <self xmlns:text="radish:text/text" text:self="3000"/>
 
 If you have a `<self/>` element inside another element, its attributes and content are applied to the parent. For example, this is equivalent to `<self>3000</self>`:
 
@@ -111,7 +111,9 @@ The text content of the element, if any, is interpreted as a unit value indicato
 
 If applied to the `self` attribute of an element, the value of the attribute is treated as a unit value indicator string to set the item's unit value.
 
-`radish:item` is also the default namespace applied to the root element _if_ the root element does not specify its own `xmlns` attribute, or an `xmlns:(prefix)` attribute where that prefix is applied to the element name itself.
+`radish:item` is also the default namespace applied like an implicit `xmlns` attribute to the root element, _unless_:
+* ...the root element specifies its own `xmlns` attribute, or
+* ...the root element specifies an `xmlns:(prefix)` attribute where that prefix is applied to the element name itself, and the namespace that it sets *is not* `radish:item` or any namespace that begins `radish:item/`...
 
 #### `radish:override`
 Applies only to specific attributes:
