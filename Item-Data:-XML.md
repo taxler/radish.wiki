@@ -54,9 +54,11 @@ Here, the element names are used as item names.
 You can also override the item name by making sure `xmlns:override="radish:override"` is set on the root element, and then using `override:name` attributes on the child elements:
 
     <self xmlns:override="radish:override">
-        <item override:name="sub-item-1"/>
-        <item override:name="sub-item=2"/>
+        <item override:name="21-jump-street"/>
+        <item override:name="22-jump-street"/>
     </self>
+
+These are valid item names but not valid XML element names, as XML elements cannot start with a number, so we need to use the `override:name` method for this to work.
 
 Note that the sub-items of an item must all have unique names. If you have several child elements with the same name, the attributes and content of each of them will be *combined* into a single item. So this:
 
@@ -119,7 +121,6 @@ If applied to the `self` attribute of an element, the value of the attribute is 
 Applies only to specific attributes:
 
 * `name` &rarr; overrides the element's name as the item name.
-* `contentns` &rarr; overrides the namespace of the text content of the element.
 
 #### `radish:item/text`
 An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as text. If there is no `self` attribute or text content, the unit value will be an empty text string.
