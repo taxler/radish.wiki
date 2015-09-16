@@ -65,7 +65,7 @@ Note that the sub-items of an item must all have unique names. If you have sever
         </sub-item>
     </self>
 
-...is equivalent to:
+...is equivalent to this:
 
     <self>
         <sub-item>
