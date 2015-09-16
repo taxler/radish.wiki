@@ -87,7 +87,7 @@ To add an element that is not interpreted as a sub-item but instead stored in th
 
 Similarly, to add ignored attributes to the parent item element:
 
-    <self xmlns:x='' x:this-attribute="ignored"/>
+    <self xmlns:extra='' extra:this-attribute="ignored"/>
 
 It is valid to treat the entire document as "extra" by setting `xmlns=""` on the root element:
 
