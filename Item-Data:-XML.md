@@ -26,7 +26,7 @@ To force the unit value to be interpreted in a particular way, add an `xmlns:(pr
 
 This example will set the unit value to "3000" as text, instead of 3000 as a number.
 
-Note that you only need to set the `xmlns:text` attribute once, on the root element, and then the `text:` prefix can be used throughout the document. (There's no harm in setting them on every element where the prefix is used, if you want to, though.)
+Note that you only need to set the `xmlns:text` attribute once, on the root element, and then the `text:` prefix can be used throughout the document. (There's no harm in setting it on every element where the prefix is used, if you want to, though.)
 
 To set the unit value content type for the element text content instead of `self` attribute, make sure the `xmlns:meta="radish:meta"` attribute is set, and then set the `meta:contentns` attribute to the content type namespace:
 
