@@ -10,6 +10,8 @@ A JSON number or `true`/`false` value on its own will be understood as setting t
 
     3000
 
+&nbsp;
+
     false
 
 In order to specify more than the unit value, you can use a JSON object with the key `"="` in order to specify more than the unit value. For example, this is equivalent to `3000` on its own:
@@ -38,6 +40,8 @@ Instead of `"!item"` you can specify one of the specialized text-based unit valu
 For example, these are equivalent:
 
     {"=": {"!item": "[this.is.an.item.query.string]"}}
+
+&nbsp;
 
     {"=": {"!item/query": "this.is.an.item.query.string"}}
 
