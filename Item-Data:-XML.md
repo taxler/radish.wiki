@@ -16,21 +16,23 @@ It is an error to have both a `self` attribute and text content on the same item
 
 To force the unit value to be interpreted in a particular way, add an `xmlns:(prefix)` for the content type's namespace value, i.e.:
 
-* `radish:text`
-* `radish:number`
-* `radish:itemquery`
+* `radish:item/text`
+* `radish:item/number`
+* `radish:item/boolean`
+* `radish:item/query`
+* `radish:item/shape-path`
 
 ...and then use this prefix on the `self` attribute:
 
-    <self xmlns:text="radish:text" text:self="3000" />
+    <self xmlns:text="radish:item/text" text:self="3000" />
 
 This example will set the unit value to "3000" as text, instead of 3000 as a number.
 
 Note that you only need to set the `xmlns:text` attribute once, on the root element, and then the `text:` prefix can be used throughout the document. (There's no harm in setting it on every element where the prefix is used, if you want to, though.)
 
-To set the unit value content type for the element text content instead of `self` attribute, make sure the `xmlns:meta="radish:meta"` attribute is set, and then set the `meta:contentns` attribute to the content type namespace:
+To set the unit value content type for the element text content instead of `self` attribute, make sure the `xmlns:override="radish:override"` attribute is set, and then set the `override:contentns` attribute to the content type namespace:
 
-    <self xmlns:meta="radish:meta" meta:contentns="radish:text">3000</self>
+    <self xmlns:override="radish:override" override:contentns="radish:item/text">3000</self>
 
 If you have a `<self/>` element inside another element, its attributes and content are applied to the parent. For example, this is equivalent to `<self>3000</self>`:
 
@@ -47,11 +49,11 @@ To specify sub-items, use child elements:
 
 Here, the element names are used as item names.
 
-You can also override the item name by making sure `xmlns:meta="radish:meta"` is set on the root element, and then using `meta:name` attributes on the child elements:
+You can also override the item name by making sure `xmlns:override="radish:override"` is set on the root element, and then using `override:name` attributes on the child elements:
 
-    <self xmlns:meta="radish:meta">
-        <item meta:name="sub-item-1"/>
-        <item meta:name="sub-item=2"/>
+    <self xmlns:override="radish:override">
+        <item override:name="sub-item-1"/>
+        <item override:name="sub-item=2"/>
     </self>
 
 Note that the sub-items of an item must all have unique names. If you have several child elements with the same name, the attributes and content of each of them will be *combined* into a single item. So this:
@@ -94,3 +96,41 @@ It is valid to treat the entire document as "extra" by setting `xmlns=""` on the
     <my-custom-xml xmlns=''>
         Blah blah blah...
     </my-custom-xml>
+
+### XML Namespace Guide
+
+#### `radish:item`
+If applied to an element, describes an item with the same name as the element _unless_:
+
+* ...it is the root element of the document, or
+* ...an attribute `name` of namespace `radish:override` is also applied to the element.
+
+The text content of the element, if any, is interpreted as a unit value indicator string to set the item's unit value.
+
+If applied to the `self` attribute of an element, the value of the attribute is treated as a unit value indicator string to set the item's unit value.
+
+`radish:item` is also the default namespace applied to the root element _if_ the root element does not specify its own `xmlns` attribute, or an `xmlns:(prefix)` attribute where that prefix is applied to the element name itself.
+
+#### `radish:override`
+Applies only to specific attributes:
+
+* `name` &rarr; overrides the element's name as the item name.
+* `contentns` &rarr; overrides the namespace of the text content of the element.
+
+#### `radish:item/text`
+An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as text. If there is no `self` attribute or text content, the unit value will be an empty text string.
+
+#### `radish:item/number`
+An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as a number. If there is no `self` attribute or text content, the unit value will be zero.
+
+#### `radish:item/boolean`
+An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as `true` or `false`. If there is no `self` attribute or text content, the unit value will be `false`.
+
+#### `radish:item/query`
+An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as an item query string. If there is no `self` attribute or text content, the unit value will be a query string that always matches zero items.
+
+#### `radish:item/shape-path`
+An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as a [[shape path|Shape Paths]]. If there is no `self` attribute or text content, the unit value will be an empty shape path.
+
+#### `` _(empty)_
+"Extra" elements and attributes, to be handled in custom scripting rather than by the item system.
