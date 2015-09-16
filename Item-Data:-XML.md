@@ -107,22 +107,20 @@ Note that it does not have to be `xmlns=''` &mdash; you could use *any* namespac
 
 ### Scripting
 
-You can define script blocks for an item by first making sure that `xmlns:script="radish:script"` is set on the root element, and then adding elements using the `script:` prefix, where the name of the element indicates the scripting language:
+You can define script blocks for an item by first making sure that `xmlns:script="radish:script"` is set on the root element, and then adding elements using the `script:` prefix, where the name of the element is the same as the file extension of the supported scripting language:
 
-* `js`: ECMAScript / JavaScript
 * `lua`: Lua
-* `moon`: MoonScript
 
 For example:
 
     <self xmlns:script="radish:script">
-        <script:js>
+        <script:lua>
          <![CDATA[
 
-            // JavaScript code goes here
+            -- Lua code goes here
 
          ]]>
-        </script:js>
+        </script:lua>
     </self>
 
 It is recommended (but not mandatory) that you use `<![CDATA[` ... `]]>` XML CDATA blocks to surround script contents, to avoid cases where special XML characters like `&` and `<` are misinterpreted when you use them in your script code. Inside a CDATA block, these characters do not mean anything special.
