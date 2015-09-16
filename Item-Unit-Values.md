@@ -12,7 +12,7 @@
  * `true` if *at least one* of its matched items has a truth value of `true`;
  * otherwise, `false`.
 * A unit item can be described with a **unit value indicator string**:
- * If the first character of an indicator string is a caret `^` then the rest of the unit string is interpreted as a literal string;
+ * If the first character of an indicator string is a caret `^` then this is removed, and the rest is interpreted as text;
  * If an indicator string is enclosed in `[` square brackets `]` then the part between these characters is interpreted as an item query;
  * If an indicator string is "`true`" or "`false`" then it indicates the obvious unit value, `true` or `false`;
  * If an indicator string can be parsed as a number (e.g. `3.5` or `-10`) then it indicates this number value;
