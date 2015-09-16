@@ -101,6 +101,8 @@ It is valid to treat the entire document as "extra" by setting `xmlns=""` on the
         Blah blah blah...
     </my-custom-xml>
 
+Note that you could use *any* custom namespace that is not `radish:item` or one that begins `radish:item/`... instead of the empty namespace.
+
 ### XML Namespace Guide
 
 #### `radish:item`
