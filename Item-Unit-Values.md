@@ -16,7 +16,7 @@
  * If an indicator string is enclosed in `[` square brackets `]` then the part between these characters is interpreted as an item query;
  * If an indicator string is "`true`" or "`false`" then it indicates the obvious unit value, `true` or `false`;
  * If an indicator string can be parsed as a number (e.g. `3.5` or `-10`) then it indicates this number value;
- * Otherwise, the indicator string is used in its entirety as a literal string.
+ * Otherwise, the whole indicator string is interpreted as text.
 * An item can have a **unit value lock**:
  * A **type lock** will only allow the item's unit value to be a value of the specified type, e.g. must be a number.
  * A **whitelist lock** will only allow the item's unit value to be one of a fixed list of values.
