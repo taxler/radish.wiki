@@ -79,7 +79,7 @@ To add values that are not interpreted by item system but are instead stored in 
 * ...is not "`self`"
 * ...does not begin with `!`
 
-By convention, a key in `[[` double square brackets `]]` is recommended.
+By convention, a key in `[[double square brackets]]` is recommended.
 
 For example:
 
