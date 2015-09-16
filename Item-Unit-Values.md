@@ -40,7 +40,16 @@
 
 ### XML
 * If the xml root element does not explicitly set its namespace, either through an `xmlns` default namespace attribute or `xmlns:(prefix)` where *(prefix)* is the root element's prefix, implicitly add `xmlns="radish:item"` to it.
-* If the xml root element's name is not "self" or the name of the item, maybe show a warning somewhere that this name is going to be ignored .
+* An xml element with namespace `radish:item` will:
+ * Use the name of the element as the item name, unless:
+   * ...it is overridden by a `name` attribute of namespace `radish:meta`.
+   * ...the item is the root of the document. By convention, this should be the name of the existing item that this data definition document is being applied to, or "self". maybe show a warning somewhere if the name is anything else.
+ * Have child elements of the same namespace interpreted as sub-items.
+ * Have non-whitespace text content interpreted as a unit value indicator string, unless:
+   * An attribute `contentns` of namespace `radish:meta` is set - this is the content namespace which should be `radish:text` to force the content to be interpreted as text, etc.
+ * Have a `self` attribute of namespace `radish:item` interpreted as a unit value indicator string.
+ * It is an error to have both text content and a `self` attribute on an item element.
+* The `self` attribute with namespace `radish:item` will be interpreted as a unit value indicator string
 * A sub-item with the name "sub-item" exists:
  * `<self> <sub_item/> </self>`
 * A sub-item with the name "sub-item" exists, and has the number `3` as its unit value:
