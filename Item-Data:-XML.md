@@ -125,7 +125,7 @@ For example:
         </script:js>
     </self>
 
-It is recommended (but not mandatory) that you use CDATA blocks `<![CDATA[` ... `]]>` to surround script contents, to avoid cases where special XML characters like `&` and `<` are misinterpreted when you use them in your script code.
+It is recommended (but not mandatory) that you use XML CDATA blocks `<![CDATA[` ... `]]>` to surround script contents, to avoid cases where special XML characters like `&` and `<` are misinterpreted when you use them in your script code. Inside a CDATA block, these characters do not mean anything special.
 
 Note that doing that means you need to avoid having the 3-character sequence `]]>` anywhere in your code, or it will be interpreted as the end of the CDATA block. You may be able to get around this by breaking up this sequence of characters with a space, but if there's no avoiding it you will have to use this ugly construction: `]]>]]&gt;<![CDATA[`
 
