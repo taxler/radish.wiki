@@ -57,10 +57,10 @@ You can also override the item name by making sure `xmlns:meta="radish:meta"` is
 Note that the sub-items of an item must all have unique names. If you have several child elements with the same name, the attributes and content of each of them will be *combined* into a single item. So this:
 
     <self>
-        <sub-item>
+        <sub-item attribute1="value1">
             <sub-sub-item-1/>
         </sub-item>
-        <sub-item>
+        <sub-item attribute2="value2">
             <sub-sub-item-2/>
         </sub-item>
     </self>
@@ -68,7 +68,7 @@ Note that the sub-items of an item must all have unique names. If you have sever
 ...is equivalent to this:
 
     <self>
-        <sub-item>
+        <sub-item attribute1="value1" attribute2="value2">
             <sub-sub-item-1/>
             <sub-sub-item-2/>
         </sub-item>
