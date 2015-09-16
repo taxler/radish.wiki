@@ -28,21 +28,21 @@ This will be understood to be "3000" as a text value, not 3000 as a number value
 
 In order to interpret a value as a unit value indicator string, use this construction:
 
-    {"=": {"!item": "3000"}}
+    {"=": {"!": "3000"}}
 
-The object with the `"!item"` key should not include any other key/value pairs.
+The object with the `"!"` key should not include any other key/value pairs.
 
 Instead of `"!item"` you can specify one of the specialized text-based unit value types:
 
-* `!item/query`
-* `!item/path`
+* `!query`
+* `!path`
 
 For example, these are equivalent:
 
-    {"=": {"!item": "[this.is.an.item.query.string]"}}
+    {"=": {"!": "[this.is.an.item.query.string]"}}
 
 &nbsp;
 
-    {"=": {"!item/query": "this.is.an.item.query.string"}}
+    {"=": {"!query": "this.is.an.item.query.string"}}
 
 TODO: numbers with units?
