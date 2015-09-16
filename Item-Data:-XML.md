@@ -60,7 +60,7 @@ You can also override the item name by making sure `xmlns:override="radish:overr
         <item override:name="22-jump-street"/>
     </self>
 
-These are valid item names but not valid XML element names, as XML elements cannot start with a number, so we need to use the `override:name` method for this to work.
+These are valid item names, but XML element names cannot start with a number, so we *need* to use the `override:name` method for this example to work.
 
 Note that the sub-items of an item must all have unique names. If you have several child elements with the same name, the attributes and content of each of them will be *combined* into a single item. So this:
 
