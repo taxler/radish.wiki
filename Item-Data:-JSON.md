@@ -14,7 +14,7 @@ A JSON number or `true`/`false` value on its own will be understood as setting t
 
     false
 
-In order to specify more than the unit value, you can use a JSON object with the key `"="` in order to specify more than the unit value. For example, this is equivalent to `3000` on its own:
+In order to specify more than the unit value, you can use a JSON object, where the key `"="` is used for the unit value. For example, this is equivalent to `3000` on its own:
 
     {"=": 3000}
 
