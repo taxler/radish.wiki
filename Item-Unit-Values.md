@@ -2,7 +2,7 @@
 * A unit value can be `true`, `false`, a number, a line of plain text, a block of plain text (i.e. many lines), a [[shape path|Shape Paths]], or an [[item query|Item Queries]].
 * By default, an item's unit value is `true`.
 * Each unit value has a corresponding **truth value**.
-* The unit values `true` & `false` correspond to the same thing as truth values.
+* The unit values `true` & `false` are the same thing as truth values.
 * The truth value for numbers is found by consulting the item method `is_number_true(value)`.
 * The default implementation of `is_number_true(value)` will *always* return `true`.
 * The truth value for text is found by consulting the item method `is_text_true(value)`.
