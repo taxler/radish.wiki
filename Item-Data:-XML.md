@@ -119,15 +119,15 @@ For example:
         <script:js>
          <![CDATA[
 
-            // JavaScript code here
+            // JavaScript code goes here
 
          ]]>
         </script:js>
     </self>
 
-It is recommended but not mandatory that you use `<![CDATA[` ... `]]>` CDATA blocks to surround the contents of your script blocks, to avoid cases where special XML characters like `&` and `<` are misinterpreted when you use them in your script code.
+It is recommended (but not mandatory) that you use CDATA blocks `<![CDATA[` ... `]]>` to surround script contents, to avoid cases where special XML characters like `&` and `<` are misinterpreted when you use them in your script code.
 
-Note that doing this means you need to avoid having the 3-character sequence `]]>` anywhere in your code, or it will be interpreted as the end of the CDATA block. You may be able to get around this by breaking up this sequence of characters with a space, but if there's no avoiding it you will have to use this ugly construction: `]]>]]&gt;<![CDATA[`
+Note that doing that means you need to avoid having the 3-character sequence `]]>` anywhere in your code, or it will be interpreted as the end of the CDATA block. You may be able to get around this by breaking up this sequence of characters with a space, but if there's no avoiding it you will have to use this ugly construction: `]]>]]&gt;<![CDATA[`
 
 ### XML Namespace Guide
 
