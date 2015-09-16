@@ -6,7 +6,7 @@ It's also useless, providing no information about the item at all.
 
 ### Unit Value
 
-A JSON number or `true`/`false` value on its own will be understood as setting the equivalent [[unit value|Unit Values]] for the item:
+A JSON number or `true`/`false` value on its own will be understood as setting the equivalent [[unit value|Item Unit Values]] for the item:
 
     3000
 
