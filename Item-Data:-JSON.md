@@ -74,7 +74,7 @@ For example:
 
 ### Custom Values
 
-To add values that are not interpreted by item system but are instead stored in the `extra_json_data` collection of the parent item, simply use an object key that:
+To add values that are not interpreted by the item system, but are instead stored in the `extra_json_data` collection of the parent item, simply use an object key that:
 * ...is not a valid item name
 * ...is not "`self`"
 * ...does not begin with `!`
