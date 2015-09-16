@@ -20,11 +20,9 @@ In order to specify more than the unit value, you can use a JSON object, where t
 
 A JSON string value on its own will be interpreted as plain text &mdash; _not_ as a unit value indicator string.
 
-For example:
+For example, this will be understood to be "3000" as a text value, not 3000 as a number value:
 
     "3000"
-
-This will be understood to be "3000" as a text value, not 3000 as a number value.
 
 In order to interpret a value as a unit value indicator string, use this construction:
 
