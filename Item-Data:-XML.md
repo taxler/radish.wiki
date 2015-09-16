@@ -105,6 +105,26 @@ It is valid to treat the entire document as "extra" by setting `xmlns=''` on the
 
 Note that it does not have to be `xmlns=''` &mdash; you could use *any* namespace value for `xmlns` that is not `radish:item` or one that begins `radish:item/`... for the same effect.
 
+### Scripting
+
+You can define script blocks for an item by first making sure that `xmlns:script="radish:script"` is set on the root element, and then adding elements using the `script:` prefix, where the name of the element indicates the scripting language:
+
+* `js`: ECMAScript / JavaScript
+* `lua`: Lua
+* `moon`: MoonScript
+
+For example:
+
+    <self xmlns:script="radish:script">
+        <script:js>
+
+            // JavaScript code here
+
+        </script:js>
+    </self>
+
+It is recommended that you use `<![CDATA[` ... `]]>' CDATA blocks to surround the contents of your script blocks, to avoid cases where special XML characters like `&` and `<` are misinterpreted when you use them in your script code.
+
 ### XML Namespace Guide
 
 #### `radish:item`
