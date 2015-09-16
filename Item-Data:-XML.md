@@ -121,11 +121,6 @@ If applied to the `self` attribute of an element, the value of the attribute is 
 * ...the root element specifies its own `xmlns` attribute, or
 * ...the root element specifies an `xmlns:(prefix)` attribute where that prefix is applied to the element name itself, and the namespace that it sets *is not* `radish:item` or any namespace that begins `radish:item/`...
 
-#### `radish:override`
-Applies only to specific attributes:
-
-* `name` &rarr; overrides the element's name as the item name.
-
 #### `radish:item/text`
 An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as text. If there is no `self` attribute or text content, the unit value will be an empty text string.
 
@@ -140,6 +135,11 @@ An extension to `radish:item` that specifies that the text content or `self` att
 
 #### `radish:item/shape-path`
 An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as a [[shape path|Shape Paths]]. If there is no `self` attribute or text content, the unit value will be an empty shape path.
+
+#### `radish:override`
+Applies only to specific attributes:
+
+* `name` &rarr; overrides the element's name as the item name.
 
 #### `` _(empty)_
 "Extra" elements and attributes, to be handled in custom scripting rather than by the item system.
