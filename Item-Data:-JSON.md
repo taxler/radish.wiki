@@ -47,7 +47,7 @@ For example, these are equivalent:
 
 Note that the `[` square brackets `]` are dropped when you specify that this is known to be an item query string.
 
-TODO: numbers with units?
+(TODO: numbers with units?)
 
 ### Sub-Items
 
