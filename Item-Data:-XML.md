@@ -1,4 +1,4 @@
-This is the simplest item data document:
+This is the simplest XML item data document:
 
     <self/>
 
