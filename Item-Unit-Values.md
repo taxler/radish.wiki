@@ -1,5 +1,5 @@
 * Each item has a **unit value**.
-* A unit value can be `true`, `false`, a number, a line of text, a block of text (i.e. many lines), a [[shape path|Shape Paths]], or an [[item query|Item Queries]].
+* A unit value can be `true`, `false`, a number, a line of plain text, a block of plain text (i.e. many lines), a [[shape path|Shape Paths]], or an [[item query|Item Queries]].
 * By default, an item's unit value is `true`.
 * Each unit value has a corresponding **truth value**.
 * The unit values `true` & `false` correspond to the same thing as truth values.
