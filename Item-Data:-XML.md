@@ -141,5 +141,5 @@ Applies only to specific attributes:
 
 * `name` &rarr; overrides the element's name as the item name.
 
-#### `` _(empty)_
+#### *(anything else)*
 "Extra" elements and attributes, to be handled in custom scripting rather than by the item system.
