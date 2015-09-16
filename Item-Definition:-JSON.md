@@ -49,6 +49,10 @@ Note that the `[` square brackets `]` are dropped when you specify that this is 
 
 (TODO: numbers with units?)
 
+### Null Handling
+
+As there is no direct equivalent to `null` as a unit value, attempting to use `null` in this way will instead result in an entry being added to `extra_json_data` where the key is `"self"` and the value is `null`.
+
 ### Sub-Items
 
 To specify sub-items, use object keys that are valid item names:
