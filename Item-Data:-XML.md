@@ -165,5 +165,10 @@ Applies only to specific attributes:
 
 * `name` &rarr; overrides the element's name as the item name.
 
+#### `radish:script`
+When applied to elements, the name of the element must be the file extension of a supported scripting language, and the text content is parsed as script code in that language.
+
+(TODO: attribute event handlers?)
+
 #### *(anything else)*
 "Extra" elements and attributes, to be handled in custom scripting rather than by the item system.
