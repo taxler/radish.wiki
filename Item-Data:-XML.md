@@ -97,7 +97,7 @@ Similarly, to add ignored attributes to the parent item element:
 
     <self xmlns:extra='' extra:this-attribute="ignored"/>
 
-It is valid to treat the entire document as "extra" by setting `xmlns=""` on the root element:
+It is valid to treat the entire document as "extra" by setting `xmlns=''` on the root element:
 
     <my-custom-xml xmlns=''>
         Blah blah blah...
