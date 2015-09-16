@@ -14,20 +14,23 @@ Alternatively, you can use the `self` attribute, though this looks a bit odd whe
 
 It is an error to have both a `self` attribute and text content on the same item element.
 
-To force the unit value to be interpreted in a particular way, add the `xmlns:meta="radish:meta"` attribute, and then set the `meta:contentns` attribute to a namespace value that represents a type of content:
+To force the unit value to be interpreted in a particular way, add an `xmlns:(prefix)` for the content type's namespace value, i.e.:
+
 * `radish:text`
 * `radish:number`
 * `radish:itemquery`
 
-    <self xmlns:meta="radish:meta" meta:contentns="radish:text">3000</self>
-
-This will set the unit value to "3000" as text, instead of 3000 as a number.
-
-To do this for the `self` attribute, add an `xmlns:(prefix)` for the content type's namespace value, and then use this prefix on the `self` attribute:
+...and then use this prefix on the `self` attribute:
 
     <self xmlns:text="radish:text" text:self="3000" />
 
-Note that you only need to set the `xmlns:text` or `xmlns:meta` attribute once, on the root element, and then the `text:` or `meta:` prefix can be used throughout the document. (There's no harm in setting them on every element if you want to, though.)
+This example will set the unit value to "3000" as text, instead of 3000 as a number.
+
+Note that you only need to set the `xmlns:text` attribute once, on the root element, and then the `text:` prefix can be used throughout the document. (There's no harm in setting them on every element where the prefix is used, if you want to, though.)
+
+To set the unit value content type for the element text content instead of `self` attribute, make sure the `xmlns:meta="radish:meta"` attribute is set, and then set the `meta:contentns` attribute to the content type namespace:
+
+    <self xmlns:meta="radish:meta" meta:contentns="radish:text">3000</self>
 
 If you have a `<self/>` element inside another element, its attributes and content are applied to the parent. For example, this is equivalent to `<self>3000</self>`:
 
