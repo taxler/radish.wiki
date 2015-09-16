@@ -32,7 +32,9 @@ Note that you only need to set the `xmlns:text` attribute once, on the root elem
 
 To set the unit value content type for the element text content instead of `self` attribute, make sure the `xmlns:override="radish:override"` attribute is set, and then set the `override:contentns` attribute to the content type namespace:
 
-    <self xmlns:override="radish:override" override:contentns="radish:item/text">3000</self>
+    <self
+      xmlns:override="radish:override"
+      override:contentns="radish:item/text">3000</self>
 
 If you have a `<self/>` element inside another element, its attributes and content are applied to the parent. For example, this is equivalent to `<self>3000</self>`:
 
