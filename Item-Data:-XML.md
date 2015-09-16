@@ -34,7 +34,7 @@ Note that you only need to set the `xmlns:text` attribute once, on the root elem
 
 Similarly, to set the unit value content type for the `self` attribute instead of the element text content:
 
-    <self xmlns:text="radish:text/text" text:self="3000"/>
+    <self xmlns:text="radish:item/text" text:self="3000"/>
 
 If you have a `<self/>` element inside another element, its attributes and content are applied to the parent. For example, this is equivalent to `<self>3000</self>`:
 
