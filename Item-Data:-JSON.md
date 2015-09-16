@@ -24,7 +24,7 @@ For example, this will be understood to be "3000" as a text value, not 3000 as a
 
     "3000"
 
-In order to interpret a value as a unit value indicator string, use this construction:
+If you want to use a unit value indicator string, use this construction:
 
     {"=": {"!": "3000"}}
 
