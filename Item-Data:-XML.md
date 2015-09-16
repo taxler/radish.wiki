@@ -117,24 +117,26 @@ The text content of the element, if any, is interpreted as a unit value indicato
 
 If applied to the `self` attribute of an element, the value of the attribute is treated as a unit value indicator string to set the item's unit value.
 
+If applied to any other attribute of an element, the name of the attribute is understood as the name of a sub-item, and the value of the attribute is interpreted as a unit value indicator string for the sub-item's unit value.
+
 `radish:item` is also the default namespace applied like an implicit `xmlns` attribute to the root element, _unless_:
 * ...the root element specifies its own `xmlns` attribute, or
 * ...the root element specifies an `xmlns:(prefix)` attribute where that prefix is applied to the element name itself, and the namespace that it sets *is not* `radish:item` or any namespace that begins `radish:item/`...
 
 #### `radish:item/text`
-An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as text. If there is no `self` attribute or text content, the unit value will be an empty text string.
+An extension to `radish:item` that specifies that the text content or attribute value should be interpreted as plain text. If there is no `self` attribute or text content, the unit value will be an empty text string.
 
 #### `radish:item/number`
-An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as a number. If there is no `self` attribute or text content, the unit value will be zero.
+An extension to `radish:item` that specifies that the value of the attribute or the text content of the element that it is applied to should be interpreted as a number. If there is no `self` attribute or text content, the unit value will be zero.
 
 #### `radish:item/boolean`
-An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as `true` or `false`. If there is no `self` attribute or text content, the unit value will be `false`.
+An extension to `radish:item` that specifies that the value of the attribute or the text content of the element that it is applied to should be interpreted as `true` or `false`. If there is no `self` attribute or text content, the unit value will be `false`.
 
 #### `radish:item/query`
-An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as an item query string. If there is no `self` attribute or text content, the unit value will be a query string that always matches zero items.
+An extension to `radish:item` that specifies that the value of the attribute or the text content of the element that it is applied to should be interpreted as an item query string. If there is no `self` attribute or text content, the unit value will be a query string that always matches zero items.
 
 #### `radish:item/shape-path`
-An extension to `radish:item` that specifies that the text content or `self` attribute should be interpreted as a [[shape path|Shape Paths]]. If there is no `self` attribute or text content, the unit value will be an empty shape path.
+An extension to `radish:item` that specifies that the value of the attribute or the text content of the element that it is applied to should be interpreted as a [[shape path|Shape Paths]]. If there is no `self` attribute or text content, the unit value will be an empty shape path.
 
 #### `radish:override`
 Applies only to specific attributes:
