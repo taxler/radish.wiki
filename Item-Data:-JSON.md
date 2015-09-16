@@ -32,10 +32,10 @@ In order to interpret a value as a unit value indicator string, use this constru
 
 The object with the `"!"` key should not include any other key/value pairs.
 
-Instead of `"!item"` you can specify one of the specialized text-based unit value types:
+Instead of `"!"` you can specify the name one of the specialized, text-based unit value types:
 
-* `!query`
-* `!path`
+* `"!query"`
+* `"!path"`
 
 For example, these are equivalent:
 
@@ -44,5 +44,7 @@ For example, these are equivalent:
 &nbsp;
 
     {"=": {"!query": "this.is.an.item.query.string"}}
+
+Note that the `[` square brackets `]` are dropped when you specify that this is known to be an item query string.
 
 TODO: numbers with units?
