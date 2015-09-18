@@ -9,3 +9,10 @@
 ### Conditionals
 * `{[item1] has [item2]}`: item1 includes item2 in its inventory.
 * `{[item1] in [item2]}`: item2 includes item1 in its inventory.
+* `{[item1] has (any)}`: item1 has any items in its inventory at all.
+
+### Actions
+* `+ [item] [item.query]`: add item(s) to inventory at any position. any items that already exist at least once in the inventory *are not* added again.
+* `+ [item] [item.query] ...`: add item(s) to the end of inventory list. items that already exist *are* added again.
+* `+ [item] ... [item.query]`: add item(s) to the start of inventory list. items that already exist *are* added again.
+* `= [item] [item.query]`: replace inventory list with only items from the given query
