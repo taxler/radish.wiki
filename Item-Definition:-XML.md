@@ -115,11 +115,11 @@ For example:
 
     <self xmlns:script="radish:script">
         <script:lua>
-         <![CDATA[
+            -- <![CDATA[
 
-            -- Lua code goes here
+            -- (... Lua code goes here ...)
 
-         ]]>
+            -- ]]>
         </script:lua>
     </self>
 
